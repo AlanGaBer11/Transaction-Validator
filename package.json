@@ -1,0 +1,23 @@
+{
+  "name": "transaction-validator",
+  "version": "1.0.0",
+  "description": "Este proyecto implementa un proceso completo de:",
+  "main": "src/app/index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "start": "node src/app/index.js",
+    "dev": "nodemon src/app/index.js",
+    "test": "echo \"No tests yet\""
+  },
+  "dependencies": {
+    "express": "^4.19.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "author": "Alan García",
+  "license": "ISC"
+}
